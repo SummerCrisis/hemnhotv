@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HEMNHO Station — TikTok OAuth Callback</title>
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; max-width: 640px; margin: 48px auto; padding: 0 20px; color: #1c2331; line-height: 1.6; }
+    code, pre { background: #f1f5f9; padding: 3px 6px; border-radius: 5px; word-break: break-all; }
+    a.btn { display: inline-block; margin-top: 12px; padding: 10px 16px; background: #1d4ed8; color: #fff; text-decoration: none; border-radius: 6px; }
+  </style>
+</head>
+<body>
+  <h1>HEMNHO Station — TikTok Authorization</h1>
+  <p id="status">Forwarding authorization code to your local HEMNHO Station listener...</p>
+  <p><a id="manual" class="btn" style="display:none" href="#">Send to local station (127.0.0.1:8765)</a></p>
+  <pre id="codebox" style="display:none; padding: 12px;"></pre>
+  <script>
+    (function () {
+      var qs = window.location.search || "";
+      var params = new URLSearchParams(qs);
+      var status = document.getElementById("status");
+      var manual = document.getElementById("manual");
+      var codebox = document.getElementById("codebox");
+      if (params.has("code") || params.has("error")) {
+        var target = "http://127.0.0.1:8765/callback" + qs;
+        manual.href = target;
+        manual.style.display = "inline-block";
+        codebox.textContent = qs;
+        codebox.style.display = "block";
+        window.location.replace(target);
+      } else {
+        status.textContent = "No authorization parameters present. You may close this page.";
+      }
+    })();
+  </script>
+</body>
+</html>
