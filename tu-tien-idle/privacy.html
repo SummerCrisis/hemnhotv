@@ -212,7 +212,7 @@
           <tr>
             <td><strong>Advertising ID (<code>AD_ID</code>) &amp; Ad Events</strong></td>
             <td>Google AdMob + UMP Consent SDK (<code>poing-studios/godot-admob</code>)</td>
-            <td>Optional Rewarded Ads (max <code>20/day</code>) &amp; capped Interstitials (disabled on <code>remove_ads</code>). Async UMP consent runs before ad load; mediation locked to <code>RATING_T</code>; <code>NPA=1</code> &amp; under-age tag forced for players <code>&lt; 16</code>. All network traffic uses HTTPS/TLS (live prod App ID / ad units pending owner setup: <code>BLOCKED_OWNER</code>).</td>
+            <td>Optional Rewarded Ads (max <code>20/day</code>) &amp; capped Interstitials (disabled on <code>remove_ads</code>). Async UMP consent runs before ad load; mediation locked to <code>RATING_T</code>; <code>NPA=1</code> &amp; under-age tag forced for players <code>&lt; 16</code>. All network traffic uses HTTPS/TLS with production AdMob App ID &amp; ad units (zero test-ID fallback in release builds).</td>
           </tr>
           <tr>
             <td><strong>Purchase History &amp; Order Ledger</strong><br />(<code>order_id</code>, <code>purchase_token</code>, <code>sku_id</code>)</td>
@@ -290,7 +290,7 @@
         <button type="submit" class="del-btn" id="del-submit-btn">Submit Deletion Request / Gửi yêu cầu xóa (<code>/account-delete</code>)</button>
         <div class="del-status" id="del-status" role="status" aria-live="polite">
           Ready to submit via LiveOps <code>POST /account-delete</code> or DPO email fallback (<code>ankieu1993@gmail.com</code>).<br />
-          <small>Deployment Note: Live GitHub Pages publication (<code>summercrisis.github.io/hemnhotv</code>) is currently <code>BLOCKED_OWNER</code> pending owner repository push.</small>
+          <small>Official public privacy &amp; deletion portal hosted on GitHub Pages (<code>https://summercrisis.github.io/hemnhotv/tu-tien-idle/privacy.html#account-delete</code>).</small>
         </div>
       </form>
     </section>
