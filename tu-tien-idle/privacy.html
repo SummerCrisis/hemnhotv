@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tu Tien Idle — Privacy Policy &amp; Account Deletion (/account-delete)</title>
+  <style>
+    :root {
+      --bg: #0c1417;
+      --surface: #152227;
+      --border: #264047;
+      --text: #e6ecee;
+      --muted: #a9bec4;
+      --jade: #38b28b;
+      --gold: #e6b84d;
+      --danger: #d96b43;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .wrap {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 24px 18px 64px;
+    }
+    header {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 5px solid var(--jade);
+      border-radius: 10px;
+      padding: 20px 22px;
+      margin-bottom: 20px;
+    }
+    h1 { margin: 0 0 8px; font-size: 1.6rem; }
+    h2 { color: var(--jade); margin-top: 26px; font-size: 1.2rem; border-bottom: 1px solid var(--border); padding-bottom: 6px; }
+    .meta { color: var(--muted); font-size: 0.92rem; }
+    .lang-bar {
+      display: flex;
+      gap: 10px;
+      margin-top: 14px;
+      flex-wrap: wrap;
+    }
+    .lang-btn {
+      background: #1d3138;
+      color: var(--text);
+      border: 1px solid var(--jade);
+      border-radius: 6px;
+      padding: 8px 14px;
+      cursor: pointer;
+      font-weight: 600;
+    }
+    .lang-btn.active {
+      background: var(--jade);
+      color: #081214;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 18px 20px;
+      margin: 14px 0;
+    }
+    .badge {
+      display: inline-block;
+      padding: 2px 8px;
+      border-radius: 4px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      background: #163029;
+      color: var(--jade);
+      border: 1px solid var(--jade);
+    }
+    .badge.gold { color: var(--gold); border-color: var(--gold); background: #2c240f; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 12px 0;
+      font-size: 0.94rem;
+    }
+    th, td {
+      border: 1px solid var(--border);
+      padding: 10px 12px;
+      text-align: left;
+      vertical-align: top;
+    }
+    th { background: #1a2c33; color: var(--gold); }
+    code {
+      background: #081012;
+      padding: 2px 6px;
+      border-radius: 4px;
+      color: #79d8b9;
+      font-size: 0.9em;
+    }
+    .hidden { display: none; }
+    .del-box { border-left: 5px solid var(--danger); }
+    .del-form {
+      margin-top: 16px;
+      padding: 16px;
+      background: #101b1f;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      display: grid;
+      gap: 12px;
+    }
+    .del-form label {
+      display: block;
+      font-weight: 600;
+      margin-bottom: 4px;
+      color: var(--text);
+    }
+    .del-form input[type="text"],
+    .del-form input[type="url"],
+    .del-form textarea {
+      width: 100%;
+      padding: 10px 12px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: #081012;
+      color: var(--text);
+      font-size: 0.95rem;
+    }
+    .del-form small {
+      display: block;
+      margin-top: 4px;
+      color: var(--muted);
+      font-size: 0.84rem;
+    }
+    .del-check {
+      display: flex;
+      gap: 10px;
+      align-items: flex-start;
+      font-size: 0.94rem;
+    }
+    .del-check input { margin-top: 4px; }
+    .del-btn {
+      background: var(--danger);
+      color: #ffffff;
+      border: none;
+      border-radius: 6px;
+      padding: 10px 18px;
+      font-weight: 700;
+      cursor: pointer;
+      justify-self: start;
+    }
+    .del-status {
+      padding: 10px 12px;
+      border-radius: 6px;
+      background: #0d191d;
+      border: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    a { color: #79d8b9; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <span class="badge">Package: com.hemnho.tutienidle · v1.0.0</span>
+      <span class="badge">VN Decree 13/2023/NĐ-CP &amp; GDPR</span>
+      <span class="badge gold">0% P2W · Age Gate &lt; 16 · UMP Consent</span>
+      <h1>Vạn Cổ Tu Tiên: Nhàn Du (Tu Tien Idle) — Privacy Policy &amp; Account Deletion</h1>
+      <div class="meta">
+        <strong>Privacy Policy &amp; Public Account Deletion (<code>/account-delete</code>)</strong><br />
+        Developer / Publisher: <strong>SummerCrisis (AndyKieu)</strong> · Contact / DPO: <a href="mailto:ankieu1993@gmail.com">ankieu1993@gmail.com</a><br />
+        Effective Date / Ngày hiệu lực: <strong>2026-12-26</strong> · Public URL: <a href="https://summercrisis.github.io/hemnhotv/tu-tien-idle/privacy.html#account-delete">https://summercrisis.github.io/hemnhotv/tu-tien-idle/privacy.html#account-delete</a>
+      </div>
+      <div class="lang-bar">
+        <button class="lang-btn active" id="btn-both" onclick="setLang('both')">Song ngữ (VI + EN)</button>
+        <button class="lang-btn" id="btn-vi" onclick="setLang('vi')">Tiếng Việt</button>
+        <button class="lang-btn" id="btn-en" onclick="setLang('en')">English</button>
+      </div>
+    </header>
+
+    <section class="card" data-lang="vi">
+      <h2>1. Tối thiểu hóa Dữ liệu (Zero-PII) &amp; Đồng thuận Tách bạch</h2>
+      <p><strong>Tu Tien Idle (Vạn Cổ Tu Tiên: Nhàn Du)</strong> là game offline-first. Chúng tôi áp dụng nguyên tắc tối thiểu hóa dữ liệu theo <strong>Nghị định 13/2023/NĐ-CP</strong> và <strong>GDPR</strong>:</p>
+      <ul>
+        <li><strong>KHÔNG thu thập:</strong> Họ tên thật, CCCD/CMND/Hộ chiếu, số điện thoại, địa chỉ email người dùng khi chơi, danh bạ, vị trí GPS chính xác, hay danh sách ứng dụng đã cài đặt.</li>
+        <li><strong>Đồng thuận rõ ràng (Điều 11 NĐ 13):</strong> Mọi ô đồng ý thu thập phân tích tùy chọn không tích sẵn; im lặng không được coi là đồng ý.</li>
+        <li><strong>Phản hồi &amp; Hộp thư:</strong> Nội dung góp ý được tự động lọc xóa email/SĐT/CCCD trước khi ghi nhật ký chẩn đoán.</li>
+      </ul>
+    </section>
+
+    <section class="card" data-lang="en">
+      <h2>1. Data Minimization (Zero-PII) &amp; Explicit Opt-In Consent</h2>
+      <p><strong>Tu Tien Idle</strong> is an offline-first cultivation idle RPG built with strict Data Minimization under <strong>Vietnam Decree 13/2023/NĐ-CP</strong> and <strong>GDPR</strong>:</p>
+      <ul>
+        <li><strong>Strictly NOT collected:</strong> Legal name, national ID/passport, phone number, contacts, precise GPS location, or installed app lists.</li>
+        <li><strong>Explicit Opt-In Consent:</strong> Analytics and ad-personalization toggles are never pre-checked; silence or inaction never constitutes consent.</li>
+        <li><strong>UMP Consent (GDPR / EEA):</strong> Google User Messaging Platform (UMP) consent is requested prior to loading any AdMob ad unit.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>2. SDKs &amp; Google Play Data Safety Matrix (Billing + AdMob/UMP + Optional HTTPS Telemetry)</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Data Category / Loại dữ liệu</th>
+            <th>SDK / Module</th>
+            <th>Purpose &amp; Retention / Mục đích &amp; Lưu trữ</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Advertising ID (<code>AD_ID</code>) &amp; Ad Events</strong></td>
+            <td>Google AdMob + UMP Consent SDK (<code>poing-studios/godot-admob</code>)</td>
+            <td>Optional Rewarded Ads (max <code>20/day</code>) &amp; capped Interstitials (disabled on <code>remove_ads</code>). Async UMP consent runs before ad load; mediation locked to <code>RATING_T</code>; <code>NPA=1</code> &amp; under-age tag forced for players <code>&lt; 16</code>. All network traffic uses HTTPS/TLS (live prod App ID / ad units pending owner setup: <code>BLOCKED_OWNER</code>).</td>
+          </tr>
+          <tr>
+            <td><strong>Purchase History &amp; Order Ledger</strong><br />(<code>order_id</code>, <code>purchase_token</code>, <code>sku_id</code>)</td>
+            <td>Google Play Billing Library v7 (<code>GodotGooglePlayBilling</code>)</td>
+            <td>Granting non-P2W IAP entitlements (<code>remove_ads</code>, <code>monthly_card</code>, <code>battle_pass_s</code>, <code>starter_pack</code>, <code>gem_pack_1..6</code>, cosmetic <code>skin_*</code>), localized Play <code>ProductDetails</code> pricing, restoring purchases via <code>queryPurchases</code>, consuming/acknowledging tokens, and RTDN audit. Anonymized to <code>ANON_&lt;sha256&gt;</code> upon account deletion.</td>
+          </tr>
+          <tr>
+            <td><strong>Anonymous Gameplay Analytics &amp; LiveOps Diagnostics</strong></td>
+            <td>Optional HTTPS Telemetry (<code>AnalyticsService</code> + <code>LiveOpsClient</code>)</td>
+            <td>Optional progression telemetry (<code>tutorial_step</code>, <code>realm_up</code>, <code>gacha_pull</code>, <code>purchase</code>, <code>ad_reward</code>, <code>tribulation_result</code>, <code>prestige</code>) and LiveOps maintenance/mail sync over HTTPS/TLS only in release builds (offline fallback when no remote endpoint is configured). Stripped of PII/hex tokens and strictly disabled for <code>&lt; 16</code> minor mode or opt-out.</td>
+          </tr>
+          <tr>
+            <td><strong>Local Save State &amp; Feedback Outbox</strong></td>
+            <td><code>SaveStore</code> (<code>user://tti_save.json</code>)</td>
+            <td>Stored locally on-device with SHA-256 integrity checksum. Wiped immediately upon deletion request along with autosave pause and RAM state reset.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="card" data-lang="vi">
+      <h2>3. Bảo vệ Người chơi Dưới 16 tuổi (Age Gate &lt; 16 &amp; Minh bạch Gacha)</h2>
+      <ul>
+        <li>Người chơi <strong>dưới 16 tuổi (<code>&lt; 16</code>)</strong> được đặt tự động vào <strong>Chế độ Zero-PII</strong>: tắt toàn bộ telemetry tùy chọn, tắt quảng cáo cá nhân hóa (<code>NPA=1</code>), và <strong>khóa tính năng quay Gacha/hộp may rủi</strong>.</li>
+        <li>Toàn bộ 40 đệ tử đều đạt được miễn phí (F2P) qua mảnh đệ tử từ Tháp Trấn Yêu, Bí Cảnh và Nhiệm vụ ngày/tuần; tỉ lệ gacha và bảo hiểm (pity 60) được công bố minh bạch trong game.</li>
+      </ul>
+    </section>
+
+    <section class="card" data-lang="en">
+      <h2>3. Age Gate &lt; 16 Protection &amp; Loot Box Transparency</h2>
+      <ul>
+        <li>Players <strong>under 16 years old (<code>&lt; 16</code>)</strong> enter <strong>Zero-PII Mode</strong>: optional analytics telemetry is disabled, personalized ads are disabled, and <strong>gacha/loot-box pulls are locked</strong>.</li>
+        <li>All 40 disciples remain 100% F2P-achievable via deterministic shards from Tower, Dungeons, and Quests. Published gacha drop rates and the 60-pull pity guarantee are disclosed directly on the Summon screen.</li>
+      </ul>
+    </section>
+
+    <section class="card del-box" id="account-delete">
+      <h2>4. Account &amp; Data Deletion (<code>/account-delete</code> — Hard Purge SLA <code>&lt;= 48h</code>)</h2>
+      <div data-lang="vi">
+        <p>Tuân thủ chính sách xóa tài khoản Google Play và Nghị định 13/2023/NĐ-CP (SLA xóa cứng <strong><code>&lt;= 48 giờ</code></strong>):</p>
+        <ol>
+          <li><strong>Trong game:</strong> Vào <code>Cài đặt &rarr; Quyền riêng tư &rarr; Xóa Tài khoản &amp; Dữ liệu (&le;48h)</code> để xóa save cục bộ, dừng autosave, đặt lại trạng thái RAM và gửi lệnh hủy khóa dữ liệu ngay lập tức.</li>
+          <li><strong>Cổng web công khai (<code>/account-delete</code>):</strong> Gửi yêu cầu trực tiếp qua biểu mẫu bên dưới (gọi <code>POST /account-delete</code> hoặc mở sẵn email tới <a href="mailto:ankieu1993@gmail.com">ankieu1993@gmail.com</a>) kèm <code>player_id</code> ẩn danh và xác nhận lại.</li>
+          <li><strong>Quy trình Crypto-Shredding:</strong> Hủy ngay lập tức khóa mã hóa (<code>user_kek</code>) tại thời điểm yêu cầu (<code>0s</code>), thu hồi phiên hoạt động, và chạy tiến trình xóa cứng định kỳ hàng giờ (<code>purge_after = now + 47h</code>) để hoàn tất xóa sạch dữ liệu trong vòng <strong><code>&lt;= 48 giờ</code></strong>.</li>
+        </ol>
+      </div>
+      <div data-lang="en">
+        <p>Compliant with Google Play Account Deletion and Vietnam Decree 13/2023/NĐ-CP (strict <strong><code>&lt;= 48h</code> hard-purge SLA</strong>):</p>
+        <ol>
+          <li><strong>In-App:</strong> Open <code>Settings &rarr; Privacy &rarr; Delete Account &amp; Data (&le;48h)</code> to wipe local save files, pause autosave, reset in-memory state, and trigger immediate KEK crypto-shredding.</li>
+          <li><strong>Public Web Form (<code>/account-delete</code>):</strong> Submit the web deletion request form below (dispatches <code>POST /account-delete</code> with automatic fallback to <a href="mailto:ankieu1993@gmail.com">ankieu1993@gmail.com</a>) with your anonymous <code>player_id</code> and explicit re-confirmation.</li>
+          <li><strong>Crypto-Shredding &amp; Purge:</strong> User encryption keys (<code>user_kek</code>) are destroyed immediately (<code>0s</code>), active sessions are revoked, and the hourly purge cron (<code>purge_after = now + 47h</code>) hard-deletes all user records strictly within <strong><code>&lt;= 48 hours</code></strong>. Financial IAP audit rows are irreversibly anonymized (<code>ANON_&lt;sha256&gt;</code>).</li>
+        </ol>
+      </div>
+
+      <form class="del-form" id="account-delete-form" action="mailto:ankieu1993@gmail.com" method="post">
+        <div>
+          <label for="del-player-id">Anonymous Player ID / Mã người chơi ẩn danh (<code>player_id</code>)</label>
+          <input type="text" id="del-player-id" name="player_id" required="required" autocomplete="off" aria-label="Anonymous Player ID" />
+          <small>Found in In-App Settings &rarr; Privacy (e.g. <code>tti_p_...</code>). Never enter real name, phone, or national ID.</small>
+        </div>
+        <div>
+          <label for="del-endpoint">LiveOps API Base URL (optional / tùy chọn HTTPS endpoint)</label>
+          <input type="url" id="del-endpoint" name="endpoint" autocomplete="off" aria-label="Optional LiveOps Base URL" />
+          <small>Leave blank when submitting offline or via static GitHub Pages; the form will fall back to <code>mailto:ankieu1993@gmail.com</code>.</small>
+        </div>
+        <div>
+          <label for="del-reason">Reason / Lý do (optional / tùy chọn)</label>
+          <textarea id="del-reason" name="reason" rows="2" maxlength="200" aria-label="Deletion reason"></textarea>
+        </div>
+        <label class="del-check">
+          <input type="checkbox" id="del-reconfirm" name="reauthenticated" required="required" />
+          <span>I confirm permanent deletion of my Tu Tien Idle account &amp; game data within <code>&lt;= 48h</code> / Tôi xác nhận xóa vĩnh viễn tài khoản &amp; dữ liệu Tu Tien Idle trong vòng <code>&lt;= 48 giờ</code>.</span>
+        </label>
+        <button type="submit" class="del-btn" id="del-submit-btn">Submit Deletion Request / Gửi yêu cầu xóa (<code>/account-delete</code>)</button>
+        <div class="del-status" id="del-status" role="status" aria-live="polite">
+          Ready to submit via LiveOps <code>POST /account-delete</code> or DPO email fallback (<code>ankieu1993@gmail.com</code>).<br />
+          <small>Deployment Note: Live GitHub Pages publication (<code>summercrisis.github.io/hemnhotv</code>) is currently <code>BLOCKED_OWNER</code> pending owner repository push.</small>
+        </div>
+      </form>
+    </section>
+
+    <section class="card">
+      <h2>5. Contact &amp; Data Protection Officer</h2>
+      <p>
+        <strong>Developer / Publisher:</strong> <strong>SummerCrisis (AndyKieu)</strong><br />
+        <strong>Contact / DPO Email:</strong> <a href="mailto:ankieu1993@gmail.com">ankieu1993@gmail.com</a><br />
+        <strong>Public Account Deletion URL:</strong> <a href="https://summercrisis.github.io/hemnhotv/tu-tien-idle/privacy.html#account-delete">https://summercrisis.github.io/hemnhotv/tu-tien-idle/privacy.html#account-delete</a> (<code>POST /account-delete</code>)
+      </p>
+    </section>
+  </div>
+
+  <script>
+    function setLang(mode) {
+      var viBlocks = document.querySelectorAll('[data-lang="vi"]');
+      var enBlocks = document.querySelectorAll('[data-lang="en"]');
+      ['btn-both', 'btn-vi', 'btn-en'].forEach(function (id) {
+        document.getElementById(id).classList.remove('active');
+      });
+      document.getElementById('btn-' + mode).classList.add('active');
+      viBlocks.forEach(function (el) { el.classList.toggle('hidden', mode === 'en'); });
+      enBlocks.forEach(function (el) { el.classList.toggle('hidden', mode === 'vi'); });
+    }
+
+    (function initDeleteForm() {
+      var form = document.getElementById('account-delete-form');
+      if (!form) return;
+      var statusEl = document.getElementById('del-status');
+      form.addEventListener('submit', function (ev) {
+        ev.preventDefault();
+        var pid = (document.getElementById('del-player-id').value || '').trim();
+        var endpoint = (document.getElementById('del-endpoint').value || '').trim().replace(/\/+$/, '');
+        var reason = (document.getElementById('del-reason').value || '').trim();
+        var confirmed = !!document.getElementById('del-reconfirm').checked;
+
+        if (!pid) {
+          statusEl.textContent = 'Please enter your anonymous player_id / Vui lòng nhập player_id ẩn danh.';
+          return;
+        }
+        if (!confirmed) {
+          statusEl.textContent = 'Please tick the confirmation checkbox / Vui lòng đánh dấu ô xác nhận.';
+          return;
+        }
+
+        function openMailFallback(note) {
+          var subject = encodeURIComponent('[Tu Tien Idle] Account Deletion Request (/account-delete): ' + pid);
+          var body = encodeURIComponent(
+            'Package: com.hemnho.tutienidle\n' +
+            'Action: /account-delete (Hard Purge SLA <= 48h)\n' +
+            'player_id: ' + pid + '\n' +
+            'reauthenticated: true\n' +
+            'reason: ' + (reason || 'User request') + '\n'
+          );
+          statusEl.textContent = note + ' Opening email fallback to ankieu1993@gmail.com...';
+          window.location.href = 'mailto:ankieu1993@gmail.com?subject=' + subject + '&body=' + body;
+        }
+
+        if (!endpoint || !/^https?:\/\//i.test(endpoint)) {
+          openMailFallback('No LiveOps endpoint configured.');
+          return;
+        }
+
+        statusEl.textContent = 'Sending POST ' + endpoint + '/account-delete ...';
+        fetch(endpoint + '/account-delete', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            player_id: pid,
+            reauthenticated: true,
+            reason: reason
+          })
+        })
+          .then(function (resp) {
+            return resp.json().then(function (data) {
+              return { ok: resp.ok, status: resp.status, data: data };
+            });
+          })
+          .then(function (res) {
+            if (res.ok && res.data && res.data.ok) {
+              statusEl.textContent =
+                'Accepted (' + (res.data.status || 'PENDING_DELETE') + ', SLA <= ' +
+                (res.data.purge_sla_hours || 48) + 'h). Anonymized ref: ' + (res.data.anonymized_id || 'ANON');
+            } else {
+              openMailFallback('LiveOps endpoint returned status ' + res.status + '.');
+            }
+          })
+          .catch(function () {
+            openMailFallback('LiveOps endpoint unreachable.');
+          });
+      });
+    })();
+  </script>
+</body>
+</html>
